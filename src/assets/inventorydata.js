@@ -1,0 +1,38 @@
+export const inventoryData = [
+  {
+    ingredient: "Tomato Sauce (kg)",
+    opening: 50,
+    used: 15,
+    wastage: 0,
+    closing: 35,
+    cost: 1600,
+    reorder: "Normal",
+  },
+  {
+    ingredient: "Pizza Dough (units)",
+    opening: 100,
+    used: 40,
+    wastage: 2,
+    closing: 58,
+    cost: 3000,
+    reorder: "Normal",
+  },
+  {
+    ingredient: "Cheese (kg)",
+    opening: 20,
+    used: 8,
+    wastage: 1,
+    closing: 11,
+    cost: 3200,
+    reorder: "Low",
+  },
+  {
+    ingredient: "Lettuce (head)",
+    opening: 30,
+    used: 10,
+    wastage: 1,
+    closing: 19,
+    cost: 900,
+    reorder: "Normal",
+  },
+];

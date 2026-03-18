@@ -1,14 +1,13 @@
 import React from 'react'
 import Navbar from './Components/Navbar'
-import Hero from './Components/Hero'
-import Comparison from './Components/Comparison'
+import Home from './Pages/Home'
 
 const App = () => {
   return (
     <div>
       <Navbar />
-      <Hero />
-      <Comparison />
+      <Home />
+      
     </div>
   )
 }
